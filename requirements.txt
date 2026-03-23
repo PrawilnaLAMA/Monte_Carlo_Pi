@@ -1,0 +1,3 @@
+matplotlib
+# Dla GPU (jeśli masz kartę NVIDIA z CUDA):
+cupy-cuda12x
